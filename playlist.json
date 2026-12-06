@@ -1,7 +1,11 @@
 {
   "playlistId": "PLG8B4zAouMmc",
-  "fetchedAt": "2026-11-28T21:26:54Z",
+  "fetchedAt": "2026-12-06T21:33:24Z",
   "tracks": [
+    {
+      "id": "Tap7L_tRqrI",
+      "title": "Khruangbin - The Recital That Never Happened"
+    },
     {
       "id": "L6lIX158Lc0",
       "title": "Pink Floyd at Pompeii - MCMLXXII"
@@ -57,10 +61,6 @@
     {
       "id": "wYgi2xXE0-M",
       "title": "Death Bat"
-    },
-    {
-      "id": "sfDtfz7vXkY",
-      "title": "Angine de Poitrine - Sherpa (Live on KEXP)"
     }
   ]
 }
