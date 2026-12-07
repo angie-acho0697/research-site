@@ -1,7 +1,31 @@
 {
   "playlistId": "PLG8B4zAouMmc",
-  "fetchedAt": "2026-11-27T12:48:28Z",
+  "fetchedAt": "2026-12-06T21:33:24Z",
   "tracks": [
+    {
+      "id": "Tap7L_tRqrI",
+      "title": "Khruangbin - The Recital That Never Happened"
+    },
+    {
+      "id": "L6lIX158Lc0",
+      "title": "Pink Floyd at Pompeii - MCMLXXII"
+    },
+    {
+      "id": "JbjZ-jZnoss",
+      "title": "King Gizzard & The Lizard Wizard - Live In Sydney '21"
+    },
+    {
+      "id": "8X_LVeLFrA8",
+      "title": "King Gizzard & The Lizard Wizard - Live in Melbourne '21"
+    },
+    {
+      "id": "Njk2YAgNMnE",
+      "title": "King Gizzard & The Lizard Wizard - Iron Lung"
+    },
+    {
+      "id": "csILUDfmtqM",
+      "title": "Khruangbin - Hold Me Up (Thank You) [Official Video]"
+    },
     {
       "id": "X4N4sPl4DSQ",
       "title": "Jos\u00e9 Gonz\u00e1lez - Crosses (Lyric Video)"
@@ -37,10 +61,6 @@
     {
       "id": "wYgi2xXE0-M",
       "title": "Death Bat"
-    },
-    {
-      "id": "sfDtfz7vXkY",
-      "title": "Angine de Poitrine - Sherpa (Live on KEXP)"
     }
   ]
 }
