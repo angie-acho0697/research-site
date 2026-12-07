@@ -1,7 +1,15 @@
 {
   "playlistId": "PLG8B4zAouMmc",
-  "fetchedAt": "2026-12-06T21:33:24Z",
+  "fetchedAt": "2026-12-07T11:10:32Z",
   "tracks": [
+    {
+      "id": "Hk3tURx8a2Q",
+      "title": "Grizzly Bear - Sleeping Ute"
+    },
+    {
+      "id": "93upmRGRN2M",
+      "title": "Bonobo - Age of Phase (Official Audio)"
+    },
     {
       "id": "Tap7L_tRqrI",
       "title": "Khruangbin - The Recital That Never Happened"
@@ -53,14 +61,6 @@
     {
       "id": "WsNZAsUvW9Y",
       "title": "Victoria Amazonica"
-    },
-    {
-      "id": "nfuzZ1wdgps",
-      "title": "Candiru"
-    },
-    {
-      "id": "wYgi2xXE0-M",
-      "title": "Death Bat"
     }
   ]
 }
