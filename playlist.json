@@ -1,7 +1,11 @@
 {
   "playlistId": "PLG8B4zAouMmc",
-  "fetchedAt": "2026-12-15T11:02:21Z",
+  "fetchedAt": "2026-12-16T21:57:52Z",
   "tracks": [
+    {
+      "id": "Zy4KtD98S2c",
+      "title": "R\u00dcF\u00dcS DU SOL - Live from Joshua Tree"
+    },
     {
       "id": "jt96zlTUyLQ",
       "title": "Catching Flies - Satisfied (Ambient Reprise) (Official Audio)"
@@ -57,10 +61,6 @@
     {
       "id": "mpEp2roKSjI",
       "title": "Khruangbin - Pon P\u00f3n (Official Video)"
-    },
-    {
-      "id": "Te1HkBx7rDw",
-      "title": "Angine de Poitrine - Mata Zyklek (Live on KEXP)"
     }
   ]
 }
